@@ -1,5 +1,19 @@
 [
   {
+    "title": "PS5SX2",
+    "platform": "PS5",
+    "from": "vk-285-345",
+    "to": "vk-285-355",
+    "date": "2026-11-29"
+  },
+  {
+    "title": "Super Mario Galaxy Vita",
+    "platform": "Vita",
+    "from": "3.0.1",
+    "to": "3.0.2",
+    "date": "2026-11-29"
+  },
+  {
     "title": "GoldenEye 007 Native",
     "platform": "PC",
     "from": "0.5.0",
