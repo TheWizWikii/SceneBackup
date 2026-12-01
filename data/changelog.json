@@ -1,5 +1,12 @@
 [
   {
+    "title": "Porpoise",
+    "platform": "PS5",
+    "from": "4.5",
+    "to": "5.0",
+    "date": "2026-11-30"
+  },
+  {
     "title": "PS5SX2",
     "platform": "PS5",
     "from": "vk-285-345",
