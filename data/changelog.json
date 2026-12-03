@@ -1,5 +1,26 @@
 [
   {
+    "title": "Mario Kart Wii (WiiCompiled)",
+    "platform": "PC",
+    "from": "0.9.5",
+    "to": "0.9.6",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Super Mario Galaxy Vita",
+    "platform": "Vita",
+    "from": "3.0.3",
+    "to": "3.0.4",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "CTR-NitroFueled",
+    "platform": "PC",
+    "from": "0.9.6",
+    "to": "0.9.7",
+    "date": "2026-12-03"
+  },
+  {
     "title": "PS Vita Alive Store",
     "platform": "Vita",
     "from": "02.20",
