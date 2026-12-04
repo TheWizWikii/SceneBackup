@@ -1,5 +1,12 @@
 [
   {
+    "title": "Vita3K-NX",
+    "platform": "Switch",
+    "from": "1.4.3",
+    "to": "1.4.4",
+    "date": "2026-12-04"
+  },
+  {
     "title": "Castlevania: Symphony of the Night",
     "platform": "PC",
     "from": "1.2.0p",
