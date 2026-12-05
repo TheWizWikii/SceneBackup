@@ -1,5 +1,12 @@
 [
   {
+    "title": "PS Vita Alive Store",
+    "platform": "Vita",
+    "from": "02.21",
+    "to": "02.23",
+    "date": "2026-12-05"
+  },
+  {
     "title": "Vita3K-NX",
     "platform": "Switch",
     "from": "1.4.3",
