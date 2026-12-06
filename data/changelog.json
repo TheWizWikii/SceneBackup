@@ -1,5 +1,19 @@
 [
   {
+    "title": "ProsperoStore",
+    "platform": "PS5",
+    "from": "1.000.121",
+    "to": "1.000.122",
+    "date": "2026-12-06"
+  },
+  {
+    "title": "PS Vita Alive Store",
+    "platform": "Vita",
+    "from": "02.23",
+    "to": "02.25",
+    "date": "2026-12-06"
+  },
+  {
     "title": "PS Vita Alive Store",
     "platform": "Vita",
     "from": "02.21",
@@ -1383,20 +1397,6 @@
     "platform": "PS3",
     "from": "0.2.5",
     "to": "0.2.6",
-    "date": "2026-10-15"
-  },
-  {
-    "title": "Tenkaichi3Decomp",
-    "platform": "PC",
-    "from": "0.1.35",
-    "to": "0.1.35.2",
-    "date": "2026-10-15"
-  },
-  {
-    "title": "God of War III Remastered",
-    "platform": "PC",
-    "from": "windows-v2.2.0",
-    "to": "windows-v2.3.0",
     "date": "2026-10-15"
   }
 ]
