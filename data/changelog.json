@@ -1,5 +1,12 @@
 [
   {
+    "title": "Vita3K-NX",
+    "platform": "Switch",
+    "from": "1.4.4",
+    "to": "1.5.0",
+    "date": "2026-12-08"
+  },
+  {
     "title": "Playden",
     "platform": "PS5",
     "from": "0.12.0",
@@ -1391,12 +1398,5 @@
     "from": "2.10",
     "to": "vk-285-171",
     "date": "2026-10-14"
-  },
-  {
-    "title": "XPSemu",
-    "platform": "PS5",
-    "from": "2.1",
-    "to": "Alpha-2.1",
-    "date": "2026-10-10"
   }
 ]
