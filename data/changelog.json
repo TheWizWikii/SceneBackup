@@ -2,6 +2,27 @@
   {
     "title": "Vita3K-NX",
     "platform": "Switch",
+    "from": "1.5.0",
+    "to": "1.5.1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Mario Kart Wii (WiiCompiled)",
+    "platform": "PC",
+    "from": "0.9.6",
+    "to": "0.9.7",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "PS Vita Alive Store",
+    "platform": "Vita",
+    "from": "02.25",
+    "to": "02.26",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Vita3K-NX",
+    "platform": "Switch",
     "from": "1.4.4",
     "to": "1.5.0",
     "date": "2026-12-08"
@@ -1377,26 +1398,5 @@
     "from": "04.11",
     "to": "04.13",
     "date": "2026-10-16"
-  },
-  {
-    "title": "Dolphin",
-    "platform": "PS4",
-    "from": "04.10",
-    "to": "04.11",
-    "date": "2026-10-15"
-  },
-  {
-    "title": "Tenkaichi3Decomp",
-    "platform": "PC",
-    "from": "0.1.35.2",
-    "to": "0.1.35.4",
-    "date": "2026-10-15"
-  },
-  {
-    "title": "PS5SX2",
-    "platform": "PS5",
-    "from": "2.10",
-    "to": "vk-285-171",
-    "date": "2026-10-14"
   }
 ]
