@@ -1,5 +1,12 @@
 [
   {
+    "title": "Monster Hunter Tri",
+    "platform": "VITA",
+    "from": "0.3.1",
+    "to": "0.4",
+    "date": "2026-12-10"
+  },
+  {
     "title": "Vita3K-NX",
     "platform": "Switch",
     "from": "1.5.0",
@@ -1390,13 +1397,6 @@
     "platform": "PC",
     "from": "windows-v2.3.0",
     "to": "windows-v2.4.0",
-    "date": "2026-10-16"
-  },
-  {
-    "title": "Dolphin",
-    "platform": "PS4",
-    "from": "04.11",
-    "to": "04.13",
     "date": "2026-10-16"
   }
 ]
