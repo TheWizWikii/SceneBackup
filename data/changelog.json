@@ -1,5 +1,12 @@
 [
   {
+    "title": "CTR-NitroFueled",
+    "platform": "PC",
+    "from": "0.9.7",
+    "to": "0.9.8",
+    "date": "2026-12-12"
+  },
+  {
     "title": "Mario Kart Wii (WiiCompiled)",
     "platform": "PC",
     "from": "0.9.7",
@@ -1391,12 +1398,5 @@
     "from": "0.1.35.4",
     "to": "0.1.36",
     "date": "2026-10-17"
-  },
-  {
-    "title": "God of War III Remastered",
-    "platform": "PC",
-    "from": "windows-v2.4.0",
-    "to": "windows-v2.4.1",
-    "date": "2026-10-16"
   }
 ]
