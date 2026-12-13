@@ -1,5 +1,26 @@
 [
   {
+    "title": "Mario Kart Wii (WiiCompiled)",
+    "platform": "PC",
+    "from": "0.9.8",
+    "to": "0.9.10",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Super Mario Galaxy Vita",
+    "platform": "Vita",
+    "from": "3.0.4",
+    "to": "3.1.2",
+    "date": "2026-12-13"
+  },
+  {
+    "title": "CTR-NitroFueled",
+    "platform": "PC",
+    "from": "0.9.8",
+    "to": "0.9.9",
+    "date": "2026-12-13"
+  },
+  {
     "title": "CTR-NitroFueled",
     "platform": "PC",
     "from": "0.9.7",
@@ -1376,27 +1397,6 @@
     "platform": "PS5",
     "from": "1.000.070",
     "to": "1.000.080",
-    "date": "2026-10-17"
-  },
-  {
-    "title": "CTR-NitroFueled",
-    "platform": "PC",
-    "from": "0.5",
-    "to": "0.5.2",
-    "date": "2026-10-17"
-  },
-  {
-    "title": "Dolphin",
-    "platform": "PS4",
-    "from": "04.13",
-    "to": "04.15",
-    "date": "2026-10-17"
-  },
-  {
-    "title": "Tenkaichi3Decomp",
-    "platform": "PC",
-    "from": "0.1.35.4",
-    "to": "0.1.36",
     "date": "2026-10-17"
   }
 ]
