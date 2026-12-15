@@ -2,6 +2,34 @@
   {
     "title": "Mario Kart Wii (WiiCompiled)",
     "platform": "PC",
+    "from": "0.9.10",
+    "to": "0.9.11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "God of War III Remastered",
+    "platform": "PC",
+    "from": "windows-v3.2.1",
+    "to": "windows-v3.3.0",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "SpartanPort",
+    "platform": "PC",
+    "from": "windows-v3.2.1",
+    "to": "windows-v3.3.0",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Super Mario Galaxy Vita",
+    "platform": "Vita",
+    "from": "3.1.2",
+    "to": "3.1.4",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Mario Kart Wii (WiiCompiled)",
+    "platform": "PC",
     "from": "0.9.8",
     "to": "0.9.10",
     "date": "2026-12-13"
@@ -1370,33 +1398,5 @@
     "from": "0.4",
     "to": "0.4.5",
     "date": "2026-10-18"
-  },
-  {
-    "title": "CTR-NitroFueled",
-    "platform": "PC",
-    "from": "0.5.2",
-    "to": "0.5.3",
-    "date": "2026-10-18"
-  },
-  {
-    "title": "Tenkaichi3Decomp",
-    "platform": "PC",
-    "from": "0.1.36",
-    "to": "0.1.37",
-    "date": "2026-10-17"
-  },
-  {
-    "title": "Dolphin",
-    "platform": "PS4",
-    "from": "04.15",
-    "to": "04.16",
-    "date": "2026-10-17"
-  },
-  {
-    "title": "ProsperoStore",
-    "platform": "PS5",
-    "from": "1.000.070",
-    "to": "1.000.080",
-    "date": "2026-10-17"
   }
 ]
