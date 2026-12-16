@@ -1,5 +1,12 @@
 [
   {
+    "title": "PS4SX2",
+    "platform": "PS4",
+    "from": "01.00",
+    "to": "02.00",
+    "date": "2026-12-16"
+  },
+  {
     "title": "Mario Kart Wii (WiiCompiled)",
     "platform": "PC",
     "from": "0.9.10",
@@ -1390,13 +1397,6 @@
     "platform": "PC",
     "from": "windows-v2.4.1",
     "to": "windows-v2.5.0",
-    "date": "2026-10-18"
-  },
-  {
-    "title": "VLC media player",
-    "platform": "PS5",
-    "from": "0.4",
-    "to": "0.4.5",
     "date": "2026-10-18"
   }
 ]
