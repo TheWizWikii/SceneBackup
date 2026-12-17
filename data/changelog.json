@@ -1,5 +1,12 @@
 [
   {
+    "title": "Super Mario Galaxy Vita",
+    "platform": "Vita",
+    "from": "3.1.4",
+    "to": "3.2",
+    "date": "2026-12-17"
+  },
+  {
     "title": "PS4SX2",
     "platform": "PS4",
     "from": "01.00",
@@ -1390,13 +1397,6 @@
     "platform": "3DS",
     "from": "2.1",
     "to": "2.2",
-    "date": "2026-10-18"
-  },
-  {
-    "title": "God of War III Remastered",
-    "platform": "PC",
-    "from": "windows-v2.4.1",
-    "to": "windows-v2.5.0",
     "date": "2026-10-18"
   }
 ]
