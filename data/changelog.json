@@ -1,5 +1,19 @@
 [
   {
+    "title": "Vita3K-NX",
+    "platform": "Switch",
+    "from": "1.5.1",
+    "to": "1.5.2",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "The Legend of Zelda: Twilight Princess (DUSK)",
+    "platform": "PC",
+    "from": "2.0.3",
+    "to": "2.0.4",
+    "date": "2026-12-18"
+  },
+  {
     "title": "Mario Kart Wii (WiiCompiled)",
     "platform": "PC",
     "from": "0.9.11",
@@ -1383,20 +1397,6 @@
     "platform": "PS5",
     "from": "0.4.5",
     "to": "0.4.6",
-    "date": "2026-10-18"
-  },
-  {
-    "title": "Salsa64",
-    "platform": "PS3",
-    "from": "0.2.7",
-    "to": "0.2.8",
-    "date": "2026-10-18"
-  },
-  {
-    "title": "ProsperoStore",
-    "platform": "PS5",
-    "from": "1.000.080",
-    "to": "1.000.090",
     "date": "2026-10-18"
   }
 ]
