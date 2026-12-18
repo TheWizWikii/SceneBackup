@@ -1,5 +1,12 @@
 [
   {
+    "title": "Super Mario Galaxy Vita",
+    "platform": "Vita",
+    "from": "3.2",
+    "to": "3.2.1",
+    "date": "2026-12-18"
+  },
+  {
     "title": "Vita3K-NX",
     "platform": "Switch",
     "from": "1.5.1",
@@ -1391,12 +1398,5 @@
     "from": "1.000.090",
     "to": "1.000.101",
     "date": "2026-10-19"
-  },
-  {
-    "title": "VLC media player",
-    "platform": "PS5",
-    "from": "0.4.5",
-    "to": "0.4.6",
-    "date": "2026-10-18"
   }
 ]
