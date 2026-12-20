@@ -1,5 +1,12 @@
 [
   {
+    "title": "ProsperoStore",
+    "platform": "PS5",
+    "from": "1.000.122",
+    "to": "1.000.123",
+    "date": "2026-12-20"
+  },
+  {
     "title": "Super Mario Galaxy Vita",
     "platform": "Vita",
     "from": "3.2.1",
@@ -1390,13 +1397,6 @@
     "platform": "PC",
     "from": "0.2.34",
     "to": "0.2.35",
-    "date": "2026-10-19"
-  },
-  {
-    "title": "CTR-NitroFueled",
-    "platform": "PC",
-    "from": "0.5.3",
-    "to": "0.5.4",
     "date": "2026-10-19"
   }
 ]
