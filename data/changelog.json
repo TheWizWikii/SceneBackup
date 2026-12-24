@@ -1,5 +1,12 @@
 [
   {
+    "title": "CTR-NitroFueled",
+    "platform": "PC",
+    "from": "0.9.9",
+    "to": "0.9.10",
+    "date": "2026-12-24"
+  },
+  {
     "title": "ProsperoStore",
     "platform": "PS5",
     "from": "1.000.123",
@@ -1391,12 +1398,5 @@
     "from": "1.5",
     "to": "v.1.5",
     "date": "2026-10-12"
-  },
-  {
-    "title": "Mario Kart Wii (WiiCompiled)",
-    "platform": "PC",
-    "from": "0.2.35",
-    "to": "0.2.36",
-    "date": "2026-10-19"
   }
 ]
