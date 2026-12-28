@@ -1,5 +1,19 @@
 [
   {
+    "title": "God of War III Remastered",
+    "platform": "PC",
+    "from": "windows-v3.3.0",
+    "to": "windows-v3.4.0",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "SpartanPort",
+    "platform": "PC",
+    "from": "windows-v3.3.0",
+    "to": "windows-v3.4.0",
+    "date": "2026-12-28"
+  },
+  {
     "title": "Mario Kart Wii (WiiCompiled)",
     "platform": "PC",
     "from": "0.9.14",
@@ -1383,20 +1397,6 @@
     "platform": "PS5",
     "from": "1.000.103",
     "to": "1.000.104",
-    "date": "2026-10-20"
-  },
-  {
-    "title": "SpartanPort",
-    "platform": "PC",
-    "from": "2.6.0",
-    "to": "windows-v2.6.0",
-    "date": "2026-10-19"
-  },
-  {
-    "title": "M33 (March33)",
-    "platform": "PS4",
-    "from": "1.03",
-    "to": "1.04",
     "date": "2026-10-20"
   }
 ]
