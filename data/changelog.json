@@ -1,5 +1,12 @@
 [
   {
+    "title": "CTR-NitroFueled",
+    "platform": "PC",
+    "from": "0.9.13",
+    "to": "0.9.14",
+    "date": "2026-12-28"
+  },
+  {
     "title": "God of War III Remastered",
     "platform": "PC",
     "from": "windows-v3.3.0",
@@ -1391,12 +1398,5 @@
     "from": "0.5.4",
     "to": "0.6",
     "date": "2026-10-21"
-  },
-  {
-    "title": "ProsperoStore",
-    "platform": "PS5",
-    "from": "1.000.103",
-    "to": "1.000.104",
-    "date": "2026-10-20"
   }
 ]
